@@ -1,0 +1,49 @@
+FEM_boundary_type: "virtual"  # Options: "fixed" or "virtual"
+
+output_flag:
+  save_figure_flag: True
+  show_figure_flag: False
+  save_per_time_step: 1000 # not used anymore
+  save_per_real_time_by_seconds: 120
+  plot_grid: False
+  plot_grid_scale_line: 1
+  plt_same_scale: True
+  plt_vmin: 5
+  plt_vmax: 30
+  save_original_figure_flag: True
+  show_original_figure_flag: True
+  print_value_flag: True
+  decimal_point: 10
+  print_to_console: True
+  calculate_time: True
+
+grid:
+  dense_grid_size: 50  # fixed value
+  coarse_grid_size: 10
+
+external_source:
+  f: 0
+
+time:
+  dt: 1
+
+initial_conditions:
+  initial_condition: 'uniform'
+  physical_length_xy: 1
+  init_value_for_area: 1.1
+
+  physical_length_z: 100
+
+reaction:
+  k_chem: 0.01
+  k_photo_surface: 20      #表面光降解速率 (h⁻¹)，范围 0.02-30.48
+  H_light: 10   #光衰减深度 (m)，通常0.1-2m
+
+flow_velocity:
+  steps:
+    - time_step: 1
+      theta_value: 45
+      v_value: 0.25
+
+solver:
+  type: linear

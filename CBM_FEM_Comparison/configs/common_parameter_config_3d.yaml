@@ -1,0 +1,41 @@
+FEM_boundary_type: "virtual"
+
+output_flag:
+  print_value_flag: True
+  decimal_point: 10
+  print_to_console: True
+  calculate_time: True
+
+grid:
+  dense_grid_size: 50
+  coarse_grid_size: 10
+
+diffusion:
+  r: 1.12e-3
+
+time:
+  dt: 1
+
+initial_conditions:
+  initial_condition: 'gaussian'
+  physical_length_xy: 1000
+  center_initial_physical_length_xy: 500
+  init_value_for_area: 1.1
+  gaussian_sigma_xy: 250
+  gaussian_amplification_coefficient: 10
+
+  physical_length_z: 500
+  center_initial_physical_length_z: 250
+  gaussian_sigma_z: 125
+
+dynamic_lambda:
+  lambda_xy_0: 6
+  lambda_z_0: 1.12e-2
+  H_xy: 10.0
+  H_z: 5.0
+
+flow_velocity:
+  steps:
+    - time_step: 1
+      theta_value: 45
+      v_value: 0.25
