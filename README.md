@@ -1,3 +1,13 @@
+# A generalized cell-based model framework for contaminant dispersion in marine environments
+This project contains the implementation for the paper:
+**[A generalized cell-based model framework for contaminant dispersion in marine environments](https://doi.org/10.1016/j.eti.2026.104920)**.
+It provides the source code for the proposed CBM model, 
+along with the validation scripts used in this study (including the chemical reaction module and the FEM benchmark).
+
+## Citation
+
+If you find this repository useful for your research, please consider citing our above paper.
+
 ## cbm-marine-dispersion-3d
 
 3D marine pollutant dispersion and reaction simulation framework, including:
